@@ -1,24 +1,39 @@
-# Todo API (FastAPI)
+# Task Manager API
 
-A barebones CRUD todo API in FastAPI. Tasks are saved to `tasks.json`, so they persist across server restarts.
+A lightweight RESTful API built with **FastAPI** and **Pydantic** that performs basic CRUD operations and persists tasks locally in `tasks.json`.
+
+**Dependencies:** Python 3.8+, `fastapi[standard]` (via `requirements.txt`)
+
+## Getting Started
+
+1. **Install dependencies:**
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+2. **Run the server:**
+
+   ```bash
+   fastapi dev main.py
+   ```
+
+   Open `http://127.0.0.1:8000/docs` for the interactive Swagger UI.
 
 ## Endpoints
 
-| Method | Path | What it does |
-|---|---|---|
-| GET | `/tasks` | List all tasks |
-| POST | `/tasks` | Create a task: `{"title": "...", "done": false}` |
-| PUT | `/tasks/{task_id}` | Replace a task (send the full task) |
-| DELETE | `/tasks/{task_id}` | Delete a task |
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `GET` | `/` | Health check / welcome message |
+| `GET` | `/tasks` | List all tasks |
+| `POST` | `/tasks` | Create a new task |
+| `PUT` | `/tasks/{task_id}` | Update an existing task |
+| `DELETE` | `/tasks/{task_id}` | Delete a task |
 
-## Run it
+## Contribute
 
-```bash
-cd fastapi
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-fastapi dev main.py
-```
+Open an issue or submit a pull request with any bug fixes or improvements.
 
-Then open http://127.0.0.1:8000/docs to try every endpoint.
+## License
+
+This project is licensed under the [MIT License](LICENSE).

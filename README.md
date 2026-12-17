@@ -1,5 +1,11 @@
 # dev
 
-My learning projects.
+Personal repository of code snippets, prototypes, and reference projects.
 
-- [fastapi](fastapi/): a barebones todo CRUD API in FastAPI, with tasks saved to a JSON file
+## Contents
+
+* [`fastapi/`](fastapi/README.md) — Task Manager CRUD API (FastAPI + JSON storage)
+
+## License
+
+[MIT License](LICENSE)
